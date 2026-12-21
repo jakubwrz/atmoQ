@@ -1,6 +1,6 @@
 # AtmoQ
 
-Workshop air quality and noise monitor for **Arduino UNO Q** with a native Android companion app (BLE pairing, live telemetry, hazard alerts, and Honor Magic Capsule / Android Live Updates support).
+Workshop air quality and noise monitor for **Arduino UNO Q** with a native Android companion app (BLE pairing, live telemetry, hazard alerts, and Android Live Updates support).
 
 ## Structure
 
