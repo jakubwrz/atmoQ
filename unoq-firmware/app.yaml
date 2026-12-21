@@ -1,0 +1,5 @@
+name: AtmoQ Workshop Monitor
+description: Workshop air cleanliness (MiCS-5524) and noise pollution (GY-MAX4466) monitor with autonomous piezo buzzer alerts, Wi-Fi provisioning, and REST/SSE API for the AtmoQ Android app.
+icon: "🌬️"
+ports:
+  - 7000

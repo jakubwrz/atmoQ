@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Frosted glass ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,24 A30,30 0 1,1 53.99,24 Z"
+        android:strokeWidth="4.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="80"
+                android:endY="80"
+                android:startX="28"
+                android:startY="28"
+                android:type="linear">
+                <item android:color="#111114" android:offset="0" />
+                <item android:color="#4B5563" android:offset="0.55" />
+                <item android:color="#111114" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Crisp sensor wave -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M35,56 C41,56 43,43 49,43 C54,43 55,65 61,65 C66,65 68,49 73,54"
+        android:strokeColor="#16A34A"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2" />
+</vector>

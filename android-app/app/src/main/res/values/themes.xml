@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.AtmoQ" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/atmoq_window_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <color name="atmoq_window_bg">#FFFFFF</color>
+</resources>

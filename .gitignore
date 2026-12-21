@@ -1,0 +1,24 @@
+# Exclude all chassis CAD, STLs, Fusion scripts, and packaged chassis archives
+chassis/
+dist/*
+!dist/AtmoQ-debug.apk
+
+# Android / Gradle build outputs & local SDK paths
+android-app/.gradle/
+android-app/.kotlin/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+.idea/
+*.iml
+.cxx/
+
+# Python caches & runtime telemetry data
+**/__pycache__/
+*.py[cod]
+unoq-firmware/python/data/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
